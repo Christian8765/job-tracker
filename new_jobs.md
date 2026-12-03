@@ -1,4 +1,4 @@
-# Job check: 2026-12-02
+# Job check: 2026-12-03
 
 ## ⚠️ Boards needing attention
 
@@ -8,13 +8,14 @@
 - Medtronic: 0 jobs for 3 runs in a row
 - Washington Post: 0 jobs for 3 runs in a row
 - Bentley Systems: 0 jobs for 3 runs in a row
+- Ticketmaster: 0 jobs for 3 runs in a row
 - Live Nation: 0 jobs for 3 runs in a row
 
 ## New today (0)
 
 No new jobs today.
 
-## All current matches (21)
+## All current matches (22)
 
 - Anthropic: [Developer Relations, Platform](https://job-boards.greenhouse.io/anthropic/jobs/5206870008)
 - Anthropic: [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://job-boards.greenhouse.io/anthropic/jobs/5456018008)
@@ -36,4 +37,5 @@ No new jobs today.
 - OpenAI: [Software Engineer, Codex Core Agents](https://jobs.ashbyhq.com/openai/7ade7a12-845c-4e3a-af23-c028420bd181)
 - OpenAI: [Full Stack Software Engineer, Monetization Platform](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67)
 - OpenAI: [Software Engineer, Full Stack — Dots](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445)
+- OpenAI: [Frontend Software Engineer, Dots](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981)
 - OpenAI: [Software Engineer, Backend — Dots](https://jobs.ashbyhq.com/openai/341a5ad4-9134-4bad-88e1-2ce0f70bf519)
