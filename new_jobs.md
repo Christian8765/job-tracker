@@ -1,4 +1,4 @@
-# Job check: 2026-12-03
+# Job check: 2026-12-04
 
 ## ⚠️ Boards needing attention
 
@@ -7,9 +7,11 @@
 - Zillow: 0 jobs for 3 runs in a row
 - Medtronic: 0 jobs for 3 runs in a row
 - Washington Post: 0 jobs for 3 runs in a row
+- Conde Nast: 0 jobs for 3 runs in a row
 - Bentley Systems: 0 jobs for 3 runs in a row
 - Ticketmaster: 0 jobs for 3 runs in a row
 - Live Nation: 0 jobs for 3 runs in a row
+- Lockheed Martin: 0 jobs for 3 runs in a row
 
 ## New today (0)
 
