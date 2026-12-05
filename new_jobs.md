@@ -1,4 +1,4 @@
-# Job check: 2026-12-04
+# Job check: 2026-12-05
 
 ## ⚠️ Boards needing attention
 
@@ -9,7 +9,6 @@
 - Washington Post: 0 jobs for 3 runs in a row
 - Conde Nast: 0 jobs for 3 runs in a row
 - Bentley Systems: 0 jobs for 3 runs in a row
-- Ticketmaster: 0 jobs for 3 runs in a row
 - Live Nation: 0 jobs for 3 runs in a row
 - Lockheed Martin: 0 jobs for 3 runs in a row
 
