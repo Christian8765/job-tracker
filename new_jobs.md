@@ -1,4 +1,4 @@
-# Job check: 2026-12-11
+# Job check: 2026-12-12
 
 ## ⚠️ Boards needing attention
 
@@ -6,6 +6,7 @@
 - Intel: 0 jobs for 3 runs in a row
 - Zillow: 0 jobs for 3 runs in a row
 - Medtronic: 0 jobs for 3 runs in a row
+- Washington Post: 0 jobs for 3 runs in a row
 - Conde Nast: 0 jobs for 3 runs in a row
 - Bentley Systems: 0 jobs for 3 runs in a row
 - Live Nation: 0 jobs for 3 runs in a row
@@ -14,14 +15,13 @@
 
 No new jobs today.
 
-## All current matches (21)
+## All current matches (22)
 
 - Anthropic: [Developer Relations, Platform](https://job-boards.greenhouse.io/anthropic/jobs/5206870008)
 - Anthropic: [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://job-boards.greenhouse.io/anthropic/jobs/5456018008)
 - Anthropic: [Machine Learning Infrastructure Engineer, Safeguards Research](https://job-boards.greenhouse.io/anthropic/jobs/5364804008)
 - Anthropic: [Security Data Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5462966008)
 - Anthropic: [Software Engineer, Research Productivity](https://job-boards.greenhouse.io/anthropic/jobs/5283063008)
-- Anthropic: [Software Engineer, Sandboxing](https://job-boards.greenhouse.io/anthropic/jobs/5440427008)
 - OpenAI: [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156)
 - OpenAI: [Software Engineer, Observability](https://jobs.ashbyhq.com/openai/d4dcd344-40cf-44d6-a7dd-172118eb0842)
 - OpenAI: [Software Engineer, Security Observability](https://jobs.ashbyhq.com/openai/1e4e9985-babf-4bd9-8fe8-a2016250780d)
@@ -37,3 +37,5 @@ No new jobs today.
 - OpenAI: [Software Engineer, Full Stack — Dots](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445)
 - OpenAI: [Frontend Software Engineer, Dots](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981)
 - OpenAI: [Software Engineer, Backend — Dots](https://jobs.ashbyhq.com/openai/341a5ad4-9134-4bad-88e1-2ce0f70bf519)
+- Lockheed Martin: [Software Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996476760583)
+- Lockheed Martin: [SAP Software Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996476760562)
