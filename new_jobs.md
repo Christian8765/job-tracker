@@ -1,4 +1,4 @@
-# Job check: 2026-12-22
+# Job check: 2026-12-23
 
 ## ⚠️ Boards needing attention
 
@@ -10,16 +10,16 @@
 - Conde Nast: 0 jobs for 3 runs in a row
 - Bentley Systems: 0 jobs for 3 runs in a row
 - Live Nation: 0 jobs for 3 runs in a row
+- Lockheed Martin: 0 jobs for 3 runs in a row
 
 ## New today (0)
 
 No new jobs today.
 
-## All current matches (20)
+## All current matches (19)
 
 - Anthropic: [Developer Relations, Platform](https://job-boards.greenhouse.io/anthropic/jobs/5206870008)
 - Anthropic: [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://job-boards.greenhouse.io/anthropic/jobs/5456018008)
-- Anthropic: [Machine Learning Infrastructure Engineer, Safeguards Research](https://job-boards.greenhouse.io/anthropic/jobs/5364804008)
 - Anthropic: [Security Data Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5462966008)
 - Anthropic: [Software Engineer, Research Productivity](https://job-boards.greenhouse.io/anthropic/jobs/5283063008)
 - OpenAI: [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156)
