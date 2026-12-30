@@ -1,4 +1,4 @@
-# Job check: 2026-12-29
+# Job check: 2026-12-30
 
 ## ⚠️ Boards needing attention
 
@@ -7,6 +7,7 @@
 - Zillow: 0 jobs for 3 runs in a row
 - Medtronic: 0 jobs for 3 runs in a row
 - Washington Post: 0 jobs for 3 runs in a row
+- Conde Nast: 0 jobs for 3 runs in a row
 - Bentley Systems: 0 jobs for 3 runs in a row
 - Live Nation: 0 jobs for 3 runs in a row
 
@@ -14,7 +15,7 @@
 
 No new jobs today.
 
-## All current matches (22)
+## All current matches (19)
 
 - Anthropic: [Developer Relations, Platform](https://job-boards.greenhouse.io/anthropic/jobs/5206870008)
 - Anthropic: [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://job-boards.greenhouse.io/anthropic/jobs/5456018008)
@@ -35,6 +36,3 @@ No new jobs today.
 - OpenAI: [Frontend Software Engineer, Dots](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981)
 - OpenAI: [Software Engineer, Backend — Dots](https://jobs.ashbyhq.com/openai/341a5ad4-9134-4bad-88e1-2ce0f70bf519)
 - OpenAI: [Data Engineer, People Innovation Labs](https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62)
-- Lockheed Martin: [Software Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996476760583)
-- Lockheed Martin: [SAP Software Engineer - E2](https://lockheedmartin.eightfold.ai/careers/job/996476760562)
-- Lockheed Martin: [Data Engineer- Intern](https://lockheedmartin.eightfold.ai/careers/job/996478360115)
